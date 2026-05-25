@@ -1,0 +1,38 @@
+.exam-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  border-left: 8px solid #2563eb;
+}
+
+.exam-card:hover {
+  transform: translateY(-6px);
+}
+
+.exam-card h2 {
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.exam-card p {
+  margin: 10px 0;
+  color: #475569;
+}
+.exam-card button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.exam-card button:hover {
+  transform: scale(1.03);
+}

@@ -1,0 +1,36 @@
+.analytics-container {
+  padding: 20px;
+}
+
+.analytics-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.analytics-card {
+  border: 1px solid #ccc;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 992px) {
+
+  .analytics-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+/* Mobile */
+
+@media screen and (max-width: 600px) {
+
+  .analytics-cards {
+    grid-template-columns: 1fr;
+  }
+
+}

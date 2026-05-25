@@ -1,0 +1,12 @@
+.exam-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.submit-btn {
+  padding: 12px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}

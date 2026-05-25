@@ -1,0 +1,80 @@
+GET http://localhost:5000/api/auth
+###
+
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "mounika",
+  "email": "mounika@gmail.com",
+  "password": "123456",
+  "role": "student"
+}
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "mounika@gmail.com",
+  "password": "123456"
+}
+###
+POST http://localhost:5000/api/exams
+Content-Type: application/json  
+
+{
+  "title": "JavaScript Exam",
+  "course": "Web Development",
+  "duration": 30,
+  "status": "Scheduled",
+  "start_time": "2026-05-23 10:00",
+  "end_time": "2026-05-23 10:30"
+}
+###
+GET http://localhost:5000/api/exams
+###
+POST http://localhost:5000/api/exams/questions
+Content-Type: application/json
+
+{
+  "exam_id": 1,
+  "question": "Which company developed React?",
+  "option_a": "Google",
+  "option_b": "Facebook",
+  "option_c": "Microsoft",
+  "option_d": "Amazon",
+  "correct_answer": "Facebook"
+}
+###
+GET http://localhost:5000/api/exams/1/questions
+
+###
+POST http://localhost:5000/api/exams/1/start
+Content-Type: application/json
+
+{
+  "student_id": 1
+}
+###
+POST http://localhost:5000/api/exams/1/submit 
+Content-Type: application/json
+
+{
+  "attempt_id": 1,
+  "answers": {
+    "1": "Facebook"
+  }
+}
+###
+GET http://localhost:5000/api/results/1
+###
+POST http://localhost:5000/api/proctor/logs
+Content-Type: application/json
+
+{
+  "attempt_id": 1,
+  "student_id": 1,
+  "message": "Tab Switched"
+}
+###
+GET http://localhost:5000/api/exams/dashboard/analytics

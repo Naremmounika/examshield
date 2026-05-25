@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+.dashboard-container {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.dashboard-container h1 {
+  margin-bottom: 25px;
+  color: #1e293b;
+}
+
+.exam-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+@media screen and (max-width: 992px) {
+
+  .exam-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media screen and (max-width: 600px) {
+
+  .exam-list {
+    grid-template-columns: 1fr;
+  }
+
+}
